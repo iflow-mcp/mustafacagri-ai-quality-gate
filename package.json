@@ -1,11 +1,11 @@
 {
-  "name": "ai-quality-gate",
+  "name": "@iflow-mcp/mustafacagri-ai-quality-gate",
   "mcpName": "io.github.mustafacagri/ai-quality-gate",
   "version": "1.0.6",
   "description": "MCP Server for AI code quality automation",
   "main": "dist/server.js",
   "bin": {
-    "ai-quality-gate": "dist/server.js"
+    "iflow-mcp-mustafacagri-ai-quality-gate": "dist/server.js"
   },
   "type": "module",
   "scripts": {
